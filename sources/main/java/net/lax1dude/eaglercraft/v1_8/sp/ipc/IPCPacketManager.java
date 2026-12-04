@@ -62,6 +62,7 @@ public class IPCPacketManager {
 		mappings.put(IPCPacket1BEnableLogging.ID, IPCPacket1BEnableLogging::new);
 		mappings.put(IPCPacket1CIssueDetected.ID, IPCPacket1CIssueDetected::new);
 		mappings.put(IPCPacketFFProcessKeepAlive.ID, IPCPacketFFProcessKeepAlive::new);
+		mappings.put(IPCPacket1DAuthenticate.ID, IPCPacket1DAuthenticate::new);
 	}
 	
 	public byte[] IPCSerialize(IPCPacketBase pkt) throws IOException {

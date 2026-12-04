@@ -180,6 +180,7 @@ public class SingleplayerServerController implements ISaveFormat {
 	public static void openLocalPlayerChannel() {
 		localPlayerNetworkManager.isPlayerChannelOpen = true;
 		sendIPCPacket(new IPCPacket0CPlayerChannel(PLAYER_CHANNEL, true));
+		sendIPCPacket(new IPCPacket1DAuthenticate());
 	}
 	
 	public static void closeLocalPlayerChannel() {
